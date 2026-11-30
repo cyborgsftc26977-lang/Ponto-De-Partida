@@ -5,6 +5,7 @@ import com.qualcomm.robotcore.eventloop.opmode.LinearOpMode;
 import org.firstinspires.ftc.teamcode.subsitemas.Intake;
 import org.firstinspires.ftc.teamcode.subsitemas.Outtake_Simples;
 import org.firstinspires.ftc.teamcode.subsitemas.movimentação_Mecanum_Orientação_à_Arena;
+import org.firstinspires.ftc.teamcode.TeleOp;
 
 
 @com.qualcomm.robotcore.eventloop.opmode.TeleOp

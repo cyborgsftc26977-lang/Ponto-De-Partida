@@ -5,6 +5,8 @@ antes de alterar alguma coisa deve se fazer um clone desse repositorio e no seu 
 
 package org.firstinspires.ftc.teamcode.subsitemas;
 
+import static java.lang.Thread.sleep;
+
 import com.qualcomm.hardware.rev.RevHubOrientationOnRobot;
 import com.qualcomm.robotcore.hardware.DcMotor;
 import com.qualcomm.robotcore.hardware.HardwareMap;
@@ -139,4 +141,61 @@ public class movimentação_Mecanum_Orientação_à_Arena {
     private double zonaMorta(double valor) {
         return Math.abs(valor) < ZONA_MORTA ? 0.0 : valor;
     }
+
+    /*Funções para autonomo*/
+
+    public void frente(double potencia, float tempo) throws InterruptedException {
+        motorEsquerdaF.setPower(potencia);
+        motorDireitaF.setPower(potencia);
+        motorEsquerdaT.setPower(potencia);
+        motorDireitaT.setPower(potencia);
+        sleep((long) tempo);
+        parar();
+    }
+
+    public void tras(double potencia, float tempo) throws InterruptedException {
+        motorEsquerdaF.setPower(-potencia);
+        motorDireitaF.setPower(-potencia);
+        motorEsquerdaT.setPower(-potencia);
+        motorDireitaT.setPower(-potencia);
+        sleep((long) tempo);
+        parar();
+    }
+
+    public void virarD(double potencia, float tempo) throws InterruptedException {
+        motorEsquerdaF.setPower(potencia);
+        motorDireitaF.setPower(-potencia);
+        motorEsquerdaT.setPower(potencia);
+        motorDireitaT.setPower(-potencia);
+        sleep((long) tempo);
+        parar();
+    }
+
+    public void virarE(double potencia, float tempo) throws InterruptedException {
+        motorEsquerdaF.setPower(-potencia);
+        motorDireitaF.setPower(potencia);
+        motorEsquerdaT.setPower(-potencia);
+        motorDireitaT.setPower(potencia);
+        sleep((long) tempo);
+        parar();
+    }
+
+    public void direita (double potencia, float tempo) throws InterruptedException {
+        motorEsquerdaF.setPower(potencia);
+        motorDireitaF.setPower(-potencia);
+        motorEsquerdaT.setPower(-potencia);
+        motorDireitaT.setPower(potencia);
+        sleep((long) tempo);
+        parar();
+    }
+
+    public void esquerda (double potencia, float tempo) throws InterruptedException {
+        motorEsquerdaF.setPower(-potencia);
+        motorDireitaF.setPower(potencia);
+        motorEsquerdaT.setPower(potencia);
+        motorDireitaT.setPower(-potencia);
+        sleep((long) tempo);
+        parar();
+    }
+
 }
