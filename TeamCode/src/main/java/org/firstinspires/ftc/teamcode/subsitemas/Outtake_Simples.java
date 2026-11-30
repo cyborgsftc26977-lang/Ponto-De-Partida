@@ -1,11 +1,10 @@
-package org.firstinspires.ftc.teamcode.subsystemas;
+package org.firstinspires.ftc.teamcode.subsitemas;
 
 import static java.lang.Thread.sleep;
 
 import com.qualcomm.robotcore.hardware.DcMotor;
 import com.qualcomm.robotcore.hardware.DcMotorSimple;
 import com.qualcomm.robotcore.hardware.HardwareMap;
-import com.qualcomm.robotcore.hardware.Servo;
 
 public class Outtake_Simples {
 
@@ -24,7 +23,7 @@ public class Outtake_Simples {
 
     int Potencia = 1;
 
-    public void lancar(){
+    public void atirar(){
         ShooterA.setPower(Potencia);
         ShooterB.setPower(Potencia);
     }

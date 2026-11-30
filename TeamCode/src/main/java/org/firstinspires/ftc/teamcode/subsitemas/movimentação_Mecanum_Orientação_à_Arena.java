@@ -3,7 +3,7 @@ tomar cuidado com nome dos motores e disposição deles no hardware
 antes de alterar alguma coisa deve se fazer um clone desse repositorio e no seu android criar uma brach*/
 
 
-package org.firstinspires.ftc.teamcode.subsystemas;
+package org.firstinspires.ftc.teamcode.subsitemas;
 
 import com.qualcomm.hardware.rev.RevHubOrientationOnRobot;
 import com.qualcomm.robotcore.hardware.DcMotor;
