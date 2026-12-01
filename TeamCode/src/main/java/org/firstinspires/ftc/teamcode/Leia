@@ -12,4 +12,36 @@ gula ) é necessário no final de toda a linha de código, ela indica que a linh
 acabou.
 
 Primeiro de tudo, precisamos importar aquilo que vamos usar no nosso código, por exemplo,
-para usar um motor, é necessário importá-lo no início do código com o comando import.
+para usar um motor, é necessário importá-lo no início do código com o comando import. Não
+é necessário fazer isso à mão, entretanto, pois o próprio AndroidStudio permite que você
+só vá escrevendo o código e, se ele identificar que é algo que já está na biblioteca, como
+motor, servo, imu, etc, ele permite que na página de erro, com um clique você automatica-
+mente importe o que deu o erro.
+
+Depois dos imports definimos se estamos escrevendo um código autônomo ou um código teleo-
+perado, utilizando os comandos @TeleOp e @Autonomous.
+
+Logo após declarar o tipo do código, normalmente uma linha abaixo, haverá o:
+
+       "public class Autonomo extends LinearOpMode {}"
+
+A parte do public class já vem quando você cria o projeto, entretanto o extends LinearOp-
+Mode deve ser colocado à mão. É nos parênteses onde ficará a grande maioria do nosso có-
+digo.
+
+Logo depois de abrir os parênteses, deveram ser criadas as privates. As privates definem
+o nome dos motores, quando foram importados, eles eram genéricos, agora com as privates
+seram definidos quantos motores tem e quais são seus nomes ( Os motores são apenas exem-
+plos, até porque isso se aplica para todos os imports ). Segue um exemplo :
+
+    "private DcMotor motorEsquerdaF"
+
+    private + ( O que você está usando ) + ( Como você quer que ele se chame )
+
+Ou, no caso de ser usado um subsistema :
+
+    "private Intake intake"
+
+    private + ( Nome do Arquivo do subsistema ) + ( Como você quer que ele se chame )
+
+
