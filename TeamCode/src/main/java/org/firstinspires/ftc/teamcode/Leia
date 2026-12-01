@@ -1,2 +1,15 @@
-Todos os subsitemas não funcionam idependete, dever ser usadas em um TeleOp ou Autonomo para funcionar
-tambem depende de funções.
+Os subsistemas não são independentes, pra serem utilizadas elas necessitam estar em um
+TeleOp ou um Autonomous, além disso, ele depende de funções
+
+No início do código, irá ter o package, ele nada mais é do que onde o código se encontra
+no AndroidStudio. Segue um exemplo :
+
+    "package org.firstinspires.ftc.teamcode;"
+
+O package é o comando que diz pro android que o que está a seguir é o local onde fica o
+código, org.firstinspires.ftc.teamcode é a pasta onde está o código, o ; ( ponto e vír-
+gula ) é necessário no final de toda a linha de código, ela indica que a linha do código
+acabou.
+
+Primeiro de tudo, precisamos importar aquilo que vamos usar no nosso código, por exemplo,
+para usar um motor, é necessário importá-lo no início do código com o comando import.
